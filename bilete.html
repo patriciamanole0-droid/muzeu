@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bilete - Muzeul de Artă</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="Logo Muzeu de Artă" class="logo">
+        <h1>Muzeul de Artă</h1>
+        <p class="subtitlu-header">Tarife de intrare, reduceri și formular de rezervare</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Acasă</a>
+        <a href="despre.html">Despre Noi</a>
+        <a href="expozitii.html">Expoziții</a>
+        <a href="colectii.html">Colecții</a>
+        <a href="evenimente.html">Evenimente</a>
+        <a href="bilete.html" class="activ">Bilete</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Preț Bilete</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Categorie Vizitator</th>
+                        <th>Tarif</th>
+                        <th>Detalii</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Adulți</td>
+                        <td>50 MDL</td>
+                        <td>Acces general la expozițiile deschise</td>
+                    </tr>
+                    <tr>
+                        <td>Studenți / Elevi</td>
+                        <td>25 MDL</td>
+                        <td>Pe baza carnetului de elev / student</td>
+                    </tr>
+                    <tr>
+                        <td>Copii sub 7 ani</td>
+                        <td>Gratuit</td>
+                        <td>Însoțiți de un părinte sau tutore</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <p><small>* Fotografiatul fără bliț este permis.</small></p>
+        </section>
+
+        <section class="doua-coloane">
+            <div>
+                <h2>Rezervare Bilet</h2>
+                <form action="#" method="post">
+                    <label for="nume">Nume și Prenume:</label>
+                    <input type="text" id="nume" name="nume" required placeholder="Ex: Popescu Andrei">
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required placeholder="nume@exemplu.md">
+
+                    <label for="categorie">Categorie Bilet:</label>
+                    <select id="categorie" name="categorie">
+                        <option value="adult">Adult - 50 MDL</option>
+                        <option value="student">Student / Elev - 25 MDL</option>
+                        <option value="copil">Copil sub 7 ani - Gratuit</option>
+                    </select>
+
+                    <label for="nr-bilete">Număr de bilete:</label>
+                    <input type="number" id="nr-bilete" name="nr-bilete" min="1" max="30" value="1">
+
+                    <label for="data">Data vizitei:</label>
+                    <input type="date" id="data" name="data" required>
+
+                    <label for="observatii">Observații (opțional):</label>
+                    <textarea id="observatii" name="observatii" rows="3" placeholder="Ex: grup școlar, solicitare ghid..."></textarea>
+
+                    <button type="submit">Trimite Cererea de Rezervare</button>
+                </form>
+            </div>
+
+            <div>
+                <h2>Vizite de Grup și Școli</h2>
+                <div class="card">
+                    <p>Pentru grupuri organizate de elevi, studenți sau turiști, recomandăm anunțarea prealabilă cu cel puțin 3 zile înainte de vizită.</p>
+                    <ul>
+                        <li>Programare flexibilă în intervalul 10:00 – 17:00.</li>
+                        <li>Posibilitate de ghidaj adaptat vârstei participanților.</li>
+                        <li>Confirmare prin email sau telefon la secretariatul muzeului.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Urmărește-ne: <a href="#">Facebook</a> | <a href="#">Instagram</a></p>
+        <p>&copy; 2026 Muzeul de Artă. Toate drepturile rezervate.</p>
+    </footer>
+
+</body>
+</html>

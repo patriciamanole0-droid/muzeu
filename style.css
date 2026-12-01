@@ -1,0 +1,295 @@
+/* Resetare și stiluri generale */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f6f4ef;
+    color: #262320;
+    line-height: 1.65;
+}
+
+/* Antet și Logo */
+header {
+    background-color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #e2dcd0;
+}
+
+.logo {
+    width: 145px;
+    height: auto;
+    margin-bottom: 8px;
+}
+
+header h1 {
+    font-size: 2rem;
+    color: #954f20;
+    letter-spacing: 0.5px;
+}
+
+.subtitlu-header {
+    color: #6b5b4b;
+    font-size: 0.95rem;
+    margin-top: 4px;
+}
+
+/* Meniu de navigare */
+nav {
+    background-color: #ec7b17;
+    padding: 12px 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: #f7f4ee;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    padding: 7px 14px;
+    border-radius: 4px;
+    transition: background-color 0.25s;
+}
+
+nav a:hover,
+nav a.activ {
+    background-color: #8f6236;
+    color: #ffffff;
+}
+
+/* Container principal */
+main {
+    max-width: 1060px;
+    margin: 28px auto;
+    padding: 28px;
+    background-color: #ffffff;
+    border: 1px solid #e2dcd0;
+    border-radius: 6px;
+}
+
+section {
+    margin-bottom: 32px;
+}
+
+h2 {
+    color: #5c3b1e;
+    border-bottom: 2px solid #e6e0d4;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+    font-size: 1.5rem;
+}
+
+h3 {
+    color: #2b2118;
+    margin-top: 12px;
+    margin-bottom: 8px;
+    font-size: 1.15rem;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+ul {
+    margin-left: 22px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* Banner / Secțiune imagine principală */
+.banner-box {
+    background-color: #fbf9f5;
+    border: 1px solid #e2dcd0;
+    border-radius: 6px;
+    padding: 16px;
+    margin-bottom: 24px;
+}
+
+.img-banner {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+    background-color: #ebe5d8;
+}
+
+/* Imagini încadrate cu descriere */
+figure.foto-cadru {
+    background-color: #fbf9f5;
+    border: 1px solid #e2dcd0;
+    border-radius: 6px;
+    padding: 12px;
+    margin: 18px 0;
+}
+
+figure.foto-cadru img {
+    width: 100%;
+    max-height: 340px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+    background-color: #ebe5d8;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: #5c5248;
+    margin-top: 8px;
+    font-style: italic;
+}
+
+/* Grid și Carduri */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 20px;
+    margin-top: 16px;
+}
+
+.card {
+    background-color: #fcfbf8;
+    border: 1px solid #e2dcd0;
+    border-radius: 6px;
+    padding: 16px;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    display: block;
+    background-color: #ebe5d8;
+}
+
+.badge {
+    display: inline-block;
+    background-color: #efe5d8;
+    color: #5c3b1e;
+    font-size: 0.8rem;
+    font-weight: bold;
+    padding: 3px 9px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
+
+/* Casete informative */
+.info-box {
+    background-color: #f8f4ec;
+    border-left: 4px solid #8f6236;
+    padding: 14px 18px;
+    border-radius: 4px;
+    margin: 16px 0;
+}
+
+/* Layout pe 2 coloane */
+.doua-coloane {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+    margin-top: 15px;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+}
+
+th, td {
+    border: 1px solid #d8d1c5;
+    padding: 11px 13px;
+    text-align: left;
+}
+
+th {
+    background-color: #2b2118;
+    color: #ffffff;
+}
+
+tr:nth-child(even) {
+    background-color: #faf8f4;
+}
+
+/* Formulare */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #fcfbf8;
+    border: 1px solid #e2dcd0;
+    padding: 18px;
+    border-radius: 6px;
+}
+
+label {
+    font-weight: bold;
+    font-size: 0.92rem;
+    color: #2b2118;
+}
+
+input, select, textarea {
+    padding: 10px;
+    border: 1px solid #c9c2b6;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background-color: #ffffff;
+}
+
+button {
+    background-color: #1e5c25;
+    color: #ffffff;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    cursor: pointer;
+    margin-top: 6px;
+}
+
+button:hover {
+    background-color: #24ad22;
+}
+
+a.link-text {
+    color: #5c3b1e;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a.link-text:hover {
+    text-decoration: underline;
+}
+
+/* Subsol */
+footer {
+    background-color: #2b2118;
+    color: #e6dfd3;
+    text-align: center;
+    padding: 22px 15px;
+    margin-top: 36px;
+}
+
+footer a {
+    color: #deb07e;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

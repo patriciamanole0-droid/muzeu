@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Muzeul de Artă</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="Logo Muzeu de Artă" class="logo">
+        <h1>Muzeul de Artă</h1>
+        <p class="subtitlu-header">Program de funcționare, adresă și formular de contact</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Acasă</a>
+        <a href="despre.html">Despre Noi</a>
+        <a href="expozitii.html">Expoziții</a>
+        <a href="colectii.html">Colecții</a>
+        <a href="evenimente.html">Evenimente</a>
+        <a href="bilete.html">Bilete</a>
+        <a href="contact.html" class="activ">Contact</a>
+    </nav>
+
+    <main>
+        <section class="doua-coloane">
+            <div>
+                <h2>Informații de Contact</h2>
+                <div class="card">
+                    <p><strong>Program:</strong> Marți – Duminică, 10:00 – 18:00 (Luni: Închis)</p>
+                    <p><strong>Adresă:</strong> Str. Artei nr. 10, Chișinău</p>
+                    <p><strong>Telefon:</strong> +373 22 000 000</p>
+                    <p><strong>Email:</strong> info@muzeuarta.md</p>
+                    <p><strong>Acces:</strong> Accesibil din zonele centrale ale orașului prin transport public și pietonal.</p>
+                </div>
+
+                <figure class="foto-cadru">
+                    <img src="muzeu art.jpg" alt="Intrarea în Muzeul de Artă">
+                    <figcaption>Intrarea vizitatorilor de pe Str. Artei nr. 10.</figcaption>
+                </figure>
+            </div>
+
+            <div>
+                <h2>Trimite-ne un Mesaj</h2>
+                <form action="#" method="post">
+                    <label for="nume-contact">Numele dvs.:</label>
+                    <input type="text" id="nume-contact" name="nume" required placeholder="Numele complet">
+
+                    <label for="email-contact">Email:</label>
+                    <input type="email" id="email-contact" name="email" required placeholder="adresa@email.md">
+
+                    <label for="subiect">Subiect:</label>
+                    <input type="text" id="subiect" name="subiect" required placeholder="Ex: Informații expoziție / Colaborare">
+
+                    <label for="mesaj">Mesaj:</label>
+                    <textarea id="mesaj" name="mesaj" rows="5" required placeholder="Scrie mesajul tău aici..."></textarea>
+
+                    <button type="submit">Trimite Mesajul</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Urmărește-ne: <a href="#">Facebook</a> | <a href="#">Instagram</a></p>
+        <p>&copy; 2026 Muzeul de Artă. Toate drepturile rezervate.</p>
+    </footer>
+
+</body>
+</html>
